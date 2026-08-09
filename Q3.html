@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Responsive Boxes</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 25px;
+        }
+
+        .container {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .box {
+            width: 200px;
+            height: 150px;
+            background-color: rgb(195, 225, 27);
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        
+        @media (min-width: 768px) {
+
+            .container {
+                flex-direction: row;
+                justify-content: center;
+            }
+
+            .box {
+                width: 300px;
+                background-color: rgb(164, 72, 230);
+            }
+
+            h1 {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Boxes</h1>
+
+    <div class="container">
+
+        <div class="box">
+            <h2>Box 1</h2>
+           
+        </div>
+
+        <div class="box">
+            <h2>Box 2</h2>
+            
+        </div>
+
+        <div class="box">
+            <h2>Box 3</h2>
+            
+        </div>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+               body{
+            margin: 0;
+
+        }
+img{
+            width:50px;
+            height: 50px;
+        }
+        h2{
+            text-align: center;
+        }
+
+       nav{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: black;
+            padding:20px;
+            align-items: center;
+        }
+
+    a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+      .cards{
+       display: flex;
+       justify-content: center;
+       margin-top: 25px;
+      }
+      .card{
+        width: 300px;
+        margin: 10px;
+        padding: 10px;
+        border-radius: 10px;
+        box-shadow: 0px 0px 10px rgba(0,0,0,0.5);
+        background-color: #f5f5f5;
+        text-align: center;
+      }
+      .card img{
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+      }
+    
+      .card a{
+        text-decoration: none;
+        color: blueviolet;
+        
+      }
+        @media (max-width: 600px) {
+         nav {
+        height: auto;
+        padding: 10px 25px;
+        display: flex;
+        flex-direction: column;
+
+    }
+    nav a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        border: 2px solid white;
+    }
+    .cards {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        margin-top: 40px;
+    }
+    .card {
+        width: 95%;
+        height: auto;
+        padding: 25px;
+    }
+    .card img {
+        width: 100%;
+        height: auto;
+    }
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+   <nav>
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRtUg89H_7efEPOy15n_hCwymtowo4YyTtTlGsxcVWKQ&s=10" alt="">
+        <a href="">Home</a>
+        <a href="">About</a>
+        <a href="">Contact</a>
+        <a href="">Register </a>
+        <a href="">Login</a>
+    </nav>
+
+    <div class="cards">
+       <div class="card">
+        <img src="https://www.carlington.in/cdn/shop/files/Carlington_elite_analog_ladies_watch_CT_2007_roseblack.jpg?v=1696689556&width=2400" alt="">
+        <h2>Carlington</h2>
+      <button>Add to Cart</button>
+       </div>
+       
+        <div class="card">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdQZhi5UKncU847QEF52LENH1sfr77Q1_39zyM2iSlFFXluKwEPCLtVs14&s=10" alt="">
+        <h2>Titan</h2>
+        <button>Add to Cart</button>
+       </div>
+
+        <div class="card">
+        <img src="https://ad.kapoorwatch.com/content/images/product/WGBB0062-400.webp" alt="">
+        <h2>Cartier</h2>
+        <button>Add to Cart</button>
+       </div>
+
+    </div>
+    </div>
+</body>
+</html>

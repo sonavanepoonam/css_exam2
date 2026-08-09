@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Section</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .section {
+            min-height: 100vh;
+            padding: 40px;
+            background-color: lightblue;
+            text-align: center;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .section h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        .section p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .section img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+     
+        @media (min-height: 700px) {
+            .section {
+                background-color: lightgreen;
+                padding: 80px;
+            }
+
+            .section h1 {
+                font-size: 55px;
+            }
+
+            .section p {
+                font-size: 25px;
+            }
+
+            .section img {
+                width: 450px;
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <section class="section">
+        <h1>Welcome to My Webpage</h1>
+
+        <p>
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Fugiat illo esse at cumque totam explicabo sunt in officiis placeat ullam aliquam debitis, eveniet hic nulla suscipit exercitationem perspiciatis quod, cupiditate corrupti inventore maiores, fuga sint. Mollitia possimus non expedita debitis pariatur ab reiciendis fugiat sint nulla? Dolores nisi, eos labore quam sit nobis nulla! Voluptatem provident architecto ut explicabo sint enim adipisci eius! Quasi, aliquid! Debitis dolorum voluptates accusantium exercitationem!
+        </p>
+
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR7_lzz8MBTj86PFTWmt1syqMEq6KpbXlcx2JAlUNrjPw&s=10" alt=" Image">
+    </section>
+
+</body>
+</html>
+

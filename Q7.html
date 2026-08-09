@@ -1,0 +1,178 @@
+```html
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Light and Dark Theme</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: white;
+            color: black;
+        }
+
+        nav {
+            background-color: #a03e3e;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        nav a {
+            color: black;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+
+        .container {
+            text-align: center;
+            padding: 50px;
+        }
+
+        h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+      
+        button {
+            padding: 12px 25px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+   
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .card {
+            width: 250px;
+            padding: 25px;
+            background-color: white;
+            border: 2px solid #cccccc;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            margin-bottom: 10px;
+        }
+
+  
+        @media (prefers-color-scheme: light) {
+            body {
+                background-color: white;
+                color: black;
+            }
+
+            nav {
+                background-color: #19356a;
+            }
+
+            nav a {
+                color: black;
+            }
+
+            .card {
+                background-color: #de33d8;
+                border-color: #cccccc;
+            }
+
+            button {
+                background-color: #007bff;
+                color: white;
+            }
+        }
+
+     
+        @media (prefers-color-scheme: dark) {
+            body {
+                background-color: #dede08;
+                color: white;
+            }
+
+            nav {
+                background-color: #222222;
+            }
+
+            nav a {
+                color: white;
+            }
+
+            .card {
+                background-color: #1e1e1e;
+                border-color: #6fdc3d;
+            }
+
+            button {
+                background-color: #00bcd4;
+                color: rgb(107, 58, 58);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <h2>My Website</h2>
+
+        <div>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <div class="container">
+
+        <h1>Welcome to My Website</h1>
+
+        <p>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore fuga nobis eius reprehenderit, dolores beatae!
+        </p>
+
+        <button>Get Started</button>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>Card 1</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia, iure.</p>
+            </div>
+
+            <div class="card">
+                <h2>Card 2</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Numquam, officia.</p>
+            </div>
+
+            <div class="card">
+                <h2>Card 3</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Facilis repellat nam explicabo blanditiis quae sunt.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
+

@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Pages</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 30px;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-color: lightblue;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 25px;
+        }
+
+        .boxes {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .box {
+            width: 250px;
+            padding: 25px;
+            background-color: white;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+     
+        @media (orientation: portrait) {
+            body {
+                background-color: lightpink;
+            }
+
+            img {
+                width: 200px;
+            }
+
+            .boxes {
+                flex-direction: column;
+            }
+        }
+
+      
+        @media (orientation: landscape) {
+            body {
+                background-color: rgb(15, 225, 215);
+            }
+
+            h1 {
+                font-size: 55px;
+            }
+
+            img {
+                width: 450px;
+            }
+
+            .boxes {
+                flex-direction: row;
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Orientation Page</h1>
+
+    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCOiYbnymil6gA_d-NNOM_cmAdPTZyijfmoP-JN0-TgCplmjn7eivU1cUY&s=10" alt="Sample Image">
+
+    <div class="boxes">
+        <div class="box">
+            <h2>Box 1</h2>
+            <p>First box</p>
+        </div>
+
+        <div class="box">
+            <h2>Box 2</h2>
+            <p>Second box</p>
+        </div>
+
+        <div class="box">
+            <h2>Box 3</h2>
+            <p>Third box</p>
+        </div>
+    </div>
+
+</body>
+</html>
+
